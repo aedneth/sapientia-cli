@@ -17,7 +17,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.0.0",
+    "@modelcontextprotocol/sdk": "^1.30.0",
     "@sapientia/core": "workspace:*",
     "@sapientia/sources-open": "workspace:*",
     "@sapientia/sources-shadow": "workspace:*",
